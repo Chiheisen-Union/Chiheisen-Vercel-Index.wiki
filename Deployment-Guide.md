@@ -64,6 +64,8 @@ Finally, trigger a redeployment on Vercel to use the new environment variable, n
 **Authenticate you Chiheisen-vercel-index**
 
 Navigate to your newly deployed chiheisen-vercel-index, usually https://xxx.vercel.app/ if you have not set a custom domain. As you are not authenticated yet, you will be redirected to the OAuth process.
+If you are somehow not redirected to the authorization process, visit this site - `https://xxx.vercel.app/onedrive-vercel-index-oauth/step-1/`
+Replace `xxx` with `your vercel custom domain`.
 
 
 **Step-1 Preparations**
