@@ -51,6 +51,7 @@ OR
 `rediss://:xxx...@some-thing-like-27934.e.aivencloud.com:27934`
 
 **Aiven Redis (ValKey)**
+
 Open Aiven.io and select get started for FREE
 ![image](https://github.com/user-attachments/assets/6aa371df-ad4e-43b1-8a0d-813067a46788)
 After that sign-up using Google or Email.
@@ -64,6 +65,7 @@ Fill in the required details, and create the FREE service
 Then copy the redis connection URL.
 
 **Add REDIS to Vercel**
+
 Inside the Vercel app settings, select "Environment Variables" and add a new Variable "REDIS_URL" whose value would the REDIS CONNECTION URL that u copied from Aiven.io
 
 **Redeploy on Vercel**
