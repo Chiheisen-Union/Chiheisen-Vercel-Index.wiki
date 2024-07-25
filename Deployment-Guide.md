@@ -43,16 +43,28 @@ Then hit deploy. Vercel will automatically build and deploy your project. Howeve
 
 Create a Redis database, and set the URL of the Redis instance to environment variable REDIS_URL inside the Vercel project. The Redis database is used for storing the required access_tokens and refresh_tokens when interfacing with OneDrive's API.
 
-You can use Upstash for this, completely free, full integration with Vercel, documentation here: [Vercel Integration](https://docs.upstash.com/redis/howto/vercelintegration) (ignore the final step Create Your Redis Client, that is already taken care of in Chiheisen-vercel-index).
+You can use Aiven.io for this, completely free.
 You can also host any Redis server, use AWS, Google Cloud, Azure, etc. As long as you have a Redis URL that Vercel can use.
 Whatever method you use, you should have a REDIS_URL present in your environment variable in Vercel which should look like:
-`redis://:xxx...@some-thing-like-35533.upstash.io:35533`
+`redis://:xxx...@some-thing-like-27934.e.aivencloud.com:27934`
 OR
-`rediss://:xxx...@some-thing-like-35533.upstash.io:35533`
-if you [enabled TLS (SSL)](https://docs.upstash.com/redis/howto/connectwithtls) on your upstash database.
-![image](https://github.com/Chiheisen-Union/Chiheisen-Vercel-Index/assets/85007966/d813e1e7-868d-4878-b4ed-f4fd48ff0f4b)
+`rediss://:xxx...@some-thing-like-27934.e.aivencloud.com:27934`
 
+**Aiven Redis (ValKey)**
+Open Aiven.io and select get started for FREE
+![image](https://github.com/user-attachments/assets/6aa371df-ad4e-43b1-8a0d-813067a46788)
+After that sign-up using Google or Email.
+![image](https://github.com/user-attachments/assets/34bc3cdc-9049-4b48-a18c-db6abfef5592)
+Then select "Personal" as shown in the above image.
+Fill in the required details.
+![image](https://github.com/user-attachments/assets/f7a37675-a9b1-4c1a-8a29-2a48aed7c2bb)
+Then select "ValKey" from the drop down menu.
+Fill in the required details, and create the FREE service
+![image](https://github.com/user-attachments/assets/0f96f345-21af-4dcc-be51-ea31647d98f0)
+Then copy the redis connection URL.
 
+**Add REDIS to Vercel**
+Inside the Vercel app settings, select "Environment Variables" and add a new Variable "REDIS_URL" whose value would the REDIS CONNECTION URL that u copied from Aiven.io
 
 **Redeploy on Vercel**
 
